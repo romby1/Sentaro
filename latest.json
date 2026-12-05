@@ -1,11 +1,11 @@
 {
-  "version": "2.1.5",
+  "version": "2.1.6",
   "notes": "Update",
   "pub_date": "2026-02-16T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/romby1/Sentaro/releases/download/v2.1.5/sentaro_2.1.5_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWDNvNW84TFNOZTFOcmlhYVhQY1lvd1AzNlNzMFFVMlBYTWVqT2lGeEhkWHJEZTJEeDZLOVRwbTRtRlhoalowaC9KdXowak8wQjkxWVVyVGo4Mk9BaWU0Rk51ME42d1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzExOTE2CWZpbGU6U2VudGFyb18yLjEuNV94NjQtc2V0dXAuZXhlCkpRb0FlV3ZiekVUa3ZUaUxBSk5rQ0MxWXFJM1RHTm5UOVJ1RFJ3cXg2eFBYZkIyR3JCTk9LcXl2eEUyT3A5MkZGb2oyTXNtcVN2NWtlTVlWUExST0R3PT0K"
+      "url": "https://github.com/romby1/Sentaro/releases/download/v2.1.6/sentaro_2.1.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWDNvNW84TFNOZXdrdVNWdVN3aWhETmk5bm55ZkpnUmRQUkU1Wk14YkhwR3pHWjJPK0I2VkVNQ0pMNVoyQzRKRlNSQXZiL3N0ZmNraU1XNCtxN29VYWtZNDd5NlVRWFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgwNDcyCWZpbGU6U2VudGFyb18yLjEuNl94NjQtc2V0dXAuZXhlClkxUDVidnlwa0pnYTZvdnVyTGUwZVZobHFjdndacHVQVUhzM0NCSmVvV2ZjNWIyVTZ2WGlOeE4xN0dEdUZPUit1aFM0aHV4Y05pdlhZQmE5bzNiWkFRPT0K"
     }
   }
 }
